@@ -1,344 +1,75 @@
-# \# ⚽ Football League Manager System  
+# ⚽ Football League Manager
 
-# 🔗 \*\*Project Source Code:\*\*  
+A Desktop GUI application built with **Java & Swing** to manage football leagues, teams, players, matches, and standings.
 
-# 👉 https://github.com/your-username/your-repository-name  
+---
 
-# 
+## 📌 Overview
 
-# ---
+This system allows users to:
 
-# 
+- Create and manage leagues
+- Add teams and players
+- Record match results
+- Track goals and points
+- Record possession statistics
+- View league standings
+- Save league data as JSON
 
-# \## 📌 Project Overview  
+---
 
-# 
+## 🛠 Technologies
 
-# Football League Manager is a Desktop GUI application developed using \*\*Java \& Swing\*\* to manage football leagues, teams, players, matches, and statistics.
+- Java
+- Java Swing
+- ArrayList & Stream API
+- Comparator (Sorting)
+- JSON File Handling
+- IntelliJ IDEA
 
-# 
+---
 
-# The system allows users to:
+## 🏗 Project Structure
 
-# 
+```
+soccer
+ ├── PLAY (LEAGUE, TEAM, PLAYER)
+ ├── event (MATCH, POSSESSION)
+ ├── util (DATASAVE)
+ └── Main.java
+```
 
-# \- Create and manage leagues  
+---
 
-# \- Add teams and players  
+## ▶ How To Run
 
-# \- Record match results  
+1. Clone the repository
+```bash
+git clone https://github.com/your-username/your-repository-name.git
+```
 
-# \- Track goals and points  
+2. Open in IntelliJ IDEA  
+3. Run `Main.java`  
 
-# \- Record possession statistics  
+Click **Start** to launch the system.
 
-# \- View standings table  
+---
 
-# \- Save league data in JSON format  
+## 🎯 Features
 
-# 
+- Automatic points calculation (Win = 3, Draw = 1)
+- Dynamic standings sorting
+- Goal tracking per player
+- Match possession recording
+- JSON data saving
 
-# This project simulates a real-world football league management system with a fully interactive graphical interface.
+---
 
-# 
+## 👨‍💻 Author
 
-# ---
+**Ahmed Sherif Mansour**  
+Computer Science Student – Ain Shams University
 
-# 
+---
 
-# \## 🚀 System Features  
-
-# 
-
-# \### 🏆 League Management
-
-# \- Create new leagues
-
-# \- Open existing leagues
-
-# \- Load saved league files
-
-# 
-
-# \### 👥 Team Management
-
-# \- Add teams to a league
-
-# \- Automatically update standings
-
-# 
-
-# \### ⚽ Player Management
-
-# \- Add players to teams
-
-# \- Store player details:
-
-# &nbsp; - Name
-
-# &nbsp; - Age
-
-# &nbsp; - Nationality
-
-# &nbsp; - Goals
-
-# \- Track top scorers dynamically
-
-# 
-
-# \### 🎮 Match Management
-
-# \- Record match results between two teams
-
-# \- Select goal scorers for each goal
-
-# \- Automatic points calculation:
-
-# &nbsp; - Win → 3 Points
-
-# &nbsp; - Draw → 1 Point
-
-# &nbsp; - Loss → 0 Points
-
-# \- Update league standings automatically
-
-# 
-
-# \### 📊 Possession Tracking
-
-# \- Record possession intervals (Start Minute → End Minute)
-
-# \- Match ends at 90+ minutes
-
-# \- Generate possession statistics per match
-
-# 
-
-# \### 📋 Standings Table
-
-# Teams sorted by:
-
-# 1\. Points (Descending)
-
-# 2\. Goals (Descending)
-
-# 3\. Team Name (Alphabetical)
-
-# 
-
-# \### 💾 Data Persistence
-
-# \- Save league data as `.json` file
-
-# \- Load saved league file
-
-# 
-
-# ---
-
-# 
-
-# \## 🛠 Technologies Used  
-
-# 
-
-# | Technology | Purpose |
-
-# |------------|----------|
-
-# | Java | Programming Language |
-
-# | Java Swing | GUI Development |
-
-# | ArrayList | Data Storage |
-
-# | Comparator | Sorting Logic |
-
-# | JSON | Data Saving |
-
-# | IntelliJ IDEA | IDE |
-
-# 
-
-# ---
-
-# 
-
-# \## 🏗 System Architecture  
-
-# 
-
-# ```
-
-# soccer
-
-# &nbsp;├── PLAY
-
-# &nbsp;│    ├── LEAGUE.java
-
-# &nbsp;│    ├── TEAM.java
-
-# &nbsp;│    ├── PLAYER.java
-
-# &nbsp;│
-
-# &nbsp;├── event
-
-# &nbsp;│    ├── MATCH.java
-
-# &nbsp;│    ├── POSSESSION.java
-
-# &nbsp;│
-
-# &nbsp;├── util
-
-# &nbsp;│    ├── DATASAVE.java
-
-# &nbsp;│
-
-# &nbsp;└── Main.java
-
-# ```
-
-# 
-
-# \### Design Concepts Used:
-
-# \- Object-Oriented Programming (OOP)
-
-# \- Encapsulation
-
-# \- Stream API
-
-# \- Comparator Sorting
-
-# \- Swing Event Handling
-
-# \- MVC-like Separation (Logic vs UI)
-
-# 
-
-# ---
-
-# 
-
-# \## ▶ How To Run The Project  
-
-# 
-
-# \### 1️⃣ Clone the Repository
-
-# ```bash
-
-# git clone https://github.com/your-username/your-repository-name.git
-
-# ```
-
-# 
-
-# \### 2️⃣ Open in IntelliJ IDEA
-
-# \- Open the project folder  
-
-# \- Make sure Java SDK (11/17+) is configured  
-
-# 
-
-# \### 3️⃣ Run the Application
-
-# Run:
-
-# 
-
-# ```
-
-# Main.java
-
-# ```
-
-# 
-
-# The application will start with:
-
-# 
-
-# ⚽ Welcome to Football System  
-
-# 
-
-# Click \*\*Start\*\* to begin.
-
-# 
-
-# ---
-
-# 
-
-# \## 🎯 Key Learning Outcomes  
-
-# 
-
-# \- Building Desktop Applications with Java Swing  
-
-# \- Handling Event-Driven Programming  
-
-# \- Implementing Real-World Data Models  
-
-# \- Sorting \& Ranking Logic  
-
-# \- Dynamic Table Updates (JTable + DefaultTableModel)  
-
-# \- Managing Application State  
-
-# \- File Handling \& JSON Saving  
-
-# 
-
-# ---
-
-# 
-
-# \## 📈 Future Enhancements  
-
-# 
-
-# \- Add Top Scorers Ranking  
-
-# \- Add Match History Filtering  
-
-# \- Implement Database Integration (MySQL)  
-
-# \- Improve UI Design (JavaFX version)  
-
-# \- Add Admin Authentication System  
-
-# \- Export League Table as PDF  
-
-# 
-
-# ---
-
-# 
-
-# \## 👨‍💻 Author  
-
-# 
-
-# \*\*Ahmed Sherif Mansour\*\*  
-
-# Computer Science Student  
-
-# Faculty of Computers \& Artificial Intelligence  
-
-# Ain Shams University  
-
-# 
-
-# ---
-
-# 
-
-# ⭐ If you found this project helpful, feel free to star the repository.
-
-
-
+⭐ Star the repo if you like it.
